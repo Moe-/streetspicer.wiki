@@ -1,6 +1,14 @@
 # Spritesheet lines
-## idle
-## idle back
+
+## attack
+### startup
+00 - 06
+### active
+07 - 12
+### recovery
+13 - 47
+
+## attack back
 
 ## hop
 ### startup
@@ -22,12 +30,5 @@
 
 ## flip back
 
-## attack
-### startup
-00 - 06
-### active
-07 - 12
-### recovery
-13 - 47
-
-## attack back
+## idle
+## idle back
